@@ -1,0 +1,25 @@
+edition = "2024"
+max_width = 120
+hard_tabs = false
+tab_spaces = 4
+newline_style = "Unix"
+use_small_heuristics = "Default"
+
+# Imports
+reorder_imports = true
+reorder_modules = true
+imports_layout = "Vertical" # one item per line when it doesn't fit
+
+# Sugar and consistency
+use_field_init_shorthand = true
+use_try_shorthand = true
+force_explicit_abi = true
+remove_nested_parens = true
+merge_derives = true
+
+# Layout
+match_block_trailing_comma = true
+trailing_comma = "Vertical"
+fn_params_layout = "Tall"
+brace_style = "SameLineWhere"
+control_brace_style = "AlwaysSameLine"

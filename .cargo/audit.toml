@@ -1,0 +1,4 @@
+# cargo-audit ignores. Keep in sync with deny.toml.
+[advisories]
+# basic-toml is a build-time dependency of askama_derive.
+ignore = ["RUSTSEC-2026-0374"]
